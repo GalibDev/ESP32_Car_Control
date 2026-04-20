@@ -44,3 +44,11 @@ GND → Common
 ---
 
 Made by ❤️ GalibDev
+
+
+<img width="589" height="1280" alt="image" src="https://github.com/user-attachments/assets/26f05a6d-6ed0-41ca-867c-daae3db83902" />
+
+<img width="589" height="1280" alt="image" src="https://github.com/user-attachments/assets/3cbf6cd7-654a-4298-bc87-ea88e9366ae2" />
+
+
+
