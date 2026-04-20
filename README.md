@@ -51,4 +51,5 @@ Made by ❤️ GalibDev
 <img width="589" height="1280" alt="image" src="https://github.com/user-attachments/assets/3cbf6cd7-654a-4298-bc87-ea88e9366ae2" />
 
 
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/b8cf96ca-cf6c-4e94-ae63-0e66e7e559a1" />
 
